@@ -13,13 +13,25 @@ const About = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-50 via-purple-50 to-slate-50 dark:from-slate-950 dark:via-emerald-950 dark:to-purple-950">
-      {/* Immersive Hero Section */}
-      <div className="relative overflow-hidden">
-        {/* Animated background elements */}
+      {/* Immersive Hero Section with Background Image */}
+      <div className="relative overflow-hidden min-h-[85vh] flex items-center">
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: 'url(/elphaba-hero.webp)' }}
+        />
+
+        {/* Dramatic Overlays */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-emerald-950/40 via-transparent to-purple-950/40" />
+
+        {/* Vignette Effect */}
+        <div className="absolute inset-0 shadow-[inset_0_0_200px_rgba(0,0,0,0.7)]" />
+
+        {/* Animated accent elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-400/20 dark:bg-emerald-500/10 rounded-full blur-3xl animate-pulse" />
-          <div className="absolute bottom-20 right-10 w-96 h-96 bg-purple-400/20 dark:bg-purple-500/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gradient-to-r from-emerald-300/10 to-purple-300/10 dark:from-emerald-500/5 dark:to-purple-500/5 rounded-full blur-3xl" />
+          <div className="absolute top-20 left-10 w-72 h-72 bg-emerald-400/10 rounded-full blur-3xl animate-pulse" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-purple-400/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
         </div>
 
         {/* Hero content */}
@@ -27,33 +39,33 @@ const About = () => {
           <div className="max-w-5xl mx-auto text-center space-y-8">
             {/* Badge */}
             <div className="flex justify-center gap-2 flex-wrap">
-              <Badge variant="outline" className="text-sm px-4 py-2 bg-emerald-500/10 border-emerald-500/30 text-emerald-700 dark:text-emerald-300 backdrop-blur-sm">
+              <Badge variant="outline" className="text-sm px-4 py-2 bg-emerald-500/20 border-emerald-400/50 text-emerald-100 backdrop-blur-md shadow-lg">
                 Animal Rights Activist
               </Badge>
-              <Badge variant="outline" className="text-sm px-4 py-2 bg-purple-500/10 border-purple-500/30 text-purple-700 dark:text-purple-300 backdrop-blur-sm">
+              <Badge variant="outline" className="text-sm px-4 py-2 bg-purple-500/20 border-purple-400/50 text-purple-100 backdrop-blur-md shadow-lg">
                 Social Justice Advocate
               </Badge>
-              <Badge variant="outline" className="text-sm px-4 py-2 bg-red-500/10 border-red-500/30 text-red-700 dark:text-red-300 backdrop-blur-sm">
+              <Badge variant="outline" className="text-sm px-4 py-2 bg-red-500/20 border-red-400/50 text-red-100 backdrop-blur-md shadow-lg">
                 Cancelled & Villainized
               </Badge>
             </div>
 
             {/* Title */}
-            <h1 className="font-serif text-6xl md:text-8xl font-bold bg-gradient-to-br from-emerald-700 via-purple-700 to-slate-900 dark:from-emerald-400 dark:via-purple-400 dark:to-slate-100 bg-clip-text text-transparent leading-tight">
+            <h1 className="font-serif text-6xl md:text-8xl lg:text-9xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-emerald-200 via-emerald-100 to-white leading-tight drop-shadow-[0_0_40px_rgba(16,185,129,0.6)]">
               Elphaba Thropp
             </h1>
 
             {/* Subtitle */}
-            <p className="font-body text-2xl md:text-3xl text-slate-700 dark:text-slate-300 max-w-3xl mx-auto leading-relaxed">
+            <p className="font-body text-2xl md:text-3xl lg:text-4xl text-emerald-50 max-w-3xl mx-auto leading-relaxed drop-shadow-[0_2px_15px_rgba(0,0,0,0.9)]">
               The Most Misunderstood Woman in Oz
             </p>
 
             {/* Quote */}
-            <blockquote className="relative border-l-4 border-emerald-600 dark:border-emerald-400 pl-6 py-2 my-8 max-w-2xl mx-auto text-left">
-              <p className="font-body text-xl md:text-2xl italic text-slate-700 dark:text-slate-300">
+            <blockquote className="relative border-l-4 border-emerald-400 pl-6 py-2 my-8 max-w-2xl mx-auto text-left backdrop-blur-sm bg-black/30 rounded-r-2xl pr-6">
+              <p className="font-body text-xl md:text-2xl italic text-emerald-50 drop-shadow-lg">
                 "No good deed goes unpunished."
               </p>
-              <footer className="mt-2 text-sm text-muted-foreground">
+              <footer className="mt-2 text-sm text-emerald-200/80">
                 — Elphaba Thropp, moments before being branded "wicked"
               </footer>
             </blockquote>
@@ -64,7 +76,7 @@ const About = () => {
       {/* Main Content */}
       <div className="container mx-auto px-4 pb-24">
         <div className="max-w-5xl mx-auto space-y-12">
-          
+
           {/* The Truth Section */}
           <Card className="backdrop-blur-sm bg-white/80 dark:bg-slate-900/80 border-2 border-emerald-200 dark:border-emerald-800 shadow-2xl overflow-hidden group hover:shadow-emerald-500/20 transition-all duration-500">
             <div className="absolute inset-0 bg-gradient-to-br from-emerald-500/5 via-transparent to-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -75,12 +87,12 @@ const About = () => {
                   The Truth About "Wicked"
                 </h2>
               </div>
-              
+
               <div className="space-y-6 font-body text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
                 <p className="text-xl md:text-2xl font-semibold text-emerald-800 dark:text-emerald-200">
                   They called her wicked. History called her a villain. But the truth? She was a whistleblower.
                 </p>
-                
+
                 <p>
                   Born with emerald-green skin in a world that worshipped conformity, Elphaba Thropp never had the luxury of blending in. What society saw as a curse, she transformed into her greatest strength—a reminder that true power comes not from fitting in, but from standing out for what's right.
                 </p>
@@ -106,7 +118,7 @@ const About = () => {
                   How They "Witched" the Witch
                 </h2>
               </div>
-              
+
               <div className="space-y-6 font-body text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
                 <p className="text-xl md:text-2xl font-semibold text-purple-800 dark:text-purple-200">
                   When she exposed the truth about the Wizard's regime, the propaganda machine kicked into overdrive.
@@ -216,7 +228,7 @@ const About = () => {
                   The Price She Paid
                 </h2>
               </div>
-              
+
               <div className="space-y-6 font-body text-lg text-slate-700 dark:text-slate-300 leading-relaxed">
                 <p>
                   Elphaba lost everything. Her reputation. Her friendship with Glinda. Her chance at a "normal" life. Her beloved teacher, Doctor Dillamond. Her safety. Eventually, even her life.
@@ -256,18 +268,18 @@ const About = () => {
                 <h2 className="font-serif text-4xl md:text-6xl font-bold bg-gradient-to-br from-emerald-700 via-purple-700 to-slate-900 dark:from-emerald-400 dark:via-purple-400 dark:to-slate-100 bg-clip-text text-transparent">
                   Her Legacy Lives On
                 </h2>
-                
+
                 <Separator className="my-6 bg-gradient-to-r from-transparent via-emerald-500 to-transparent" />
-                
+
                 <div className="font-body text-lg md:text-xl text-slate-700 dark:text-slate-300 max-w-3xl mx-auto space-y-4">
                   <p>
                     Every activist who's been called "too radical." Every whistleblower who's been branded a traitor. Every person who's been othered for refusing to stay silent.
                   </p>
-                  
+
                   <p className="text-2xl font-serif font-bold text-emerald-800 dark:text-emerald-200 leading-relaxed">
                     They're all carrying forward what Elphaba started.
                   </p>
-                  
+
                   <p>
                     The story of the "Wicked Witch" is a reminder that history is written by the victors—but the truth has a way of emerging. What one generation calls "wicked," the next might call "brave."
                   </p>
