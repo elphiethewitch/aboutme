@@ -30,8 +30,8 @@ const Index = () => {
             Elphaba Thropp
           </h1>
           <p className="font-body text-2xl md:text-3xl lg:text-4xl text-emerald-50 max-w-2xl mx-auto mt-6 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
-            They called her wicked.<br />
-            She called it resistance.
+            She called it resistance.<br />
+            They called her wicked.
           </p>
           <div className="mt-10">
             <Link to="/about">
