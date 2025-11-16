@@ -294,15 +294,6 @@ const About = () => {
                     — Elphaba Thropp, "Defying Gravity"
                   </p>
                 </div>
-
-                <div className="pt-8 flex flex-wrap gap-4 justify-center">
-                  <Button size="lg" className="text-lg px-8 py-6 bg-gradient-to-r from-emerald-600 to-emerald-700 hover:from-emerald-700 hover:to-emerald-800 text-white shadow-lg hover:shadow-emerald-500/50 transition-all duration-300">
-                    Join the Resistance
-                  </Button>
-                  <Button size="lg" variant="outline" className="text-lg px-8 py-6 border-2 border-purple-600 text-purple-700 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-purple-950/30 shadow-lg transition-all duration-300">
-                    Learn Her Story
-                  </Button>
-                </div>
               </div>
             </CardContent>
           </Card>
