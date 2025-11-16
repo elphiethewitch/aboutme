@@ -74,7 +74,7 @@ const About = () => {
       </div>
 
       {/* Main Content */}
-      <div className="container mx-auto px-4 pb-24">
+      <div className="container mx-auto px-4 py-24 pb-24">
         <div className="max-w-5xl mx-auto space-y-12">
 
           {/* The Truth Section */}
