@@ -19,6 +19,11 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				sans: ['Inter Variable', 'Inter', 'system-ui', 'sans-serif'],
+				serif: ['Playfair Display Variable', 'Playfair Display', 'Georgia', 'serif'],
+				body: ['Crimson Pro Variable', 'Crimson Pro', 'Georgia', 'serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
